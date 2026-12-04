@@ -12,13 +12,13 @@
   "lastChangelogVersion": "1.5.2",
   "outputPad": 0,
   "packages": [
-    "npm:@ff-labs/pi-fff@0.10.3",
-    "npm:pi-web-access@0.33.0",
-    "npm:@gamaraan/todos-tool@0.2.4",
+    "npm:@ff-labs/pi-fff@0.11.0",
+    "npm:pi-web-access@0.48.0",
+    "npm:@gamaraan/todos-tool@0.3.0",
     "npm:@bacnh85/pi-plan@0.16.7",
     "npm:@parke.dev/pi-subagent@0.8.0",
     {
-      "source": "npm:pi-antigravity@0.15.0",
+      "source": "npm:pi-antigravity@0.16.0",
       "extensions": [
         "src/index.ts",
         "src/features/generate-image.ts"
@@ -45,6 +45,7 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access@0.33.0\",\"scope\":\"user\"}": "0.33.0",
     "{\"source\":\"npm:@bacnh85/pi-plan@0.16.7\",\"scope\":\"user\"}": "0.16.7",
-    "{\"source\":\"npm:@parke.dev/pi-subagent@0.8.0\",\"scope\":\"user\"}": "0.8.0"
+    "{\"source\":\"npm:@parke.dev/pi-subagent@0.8.0\",\"scope\":\"user\"}": "0.8.0",
+    "{\"source\":\"npm:pi-web-access@0.48.0\",\"scope\":\"user\"}": "0.48.0"
   }
 }
