@@ -114,6 +114,26 @@
           }
         },
         {
+          "id": "MiniMax-H3-Max-bd",
+          "name": "MiniMax H3 Max (BD)",
+          "reasoning": true
+        },
+        {
+          "id": "MiniMax-H3-Regeneration-bd",
+          "name": "MiniMax H3 Regeneration (BD)",
+          "reasoning": true
+        },
+        {
+          "id": "MiniMax-H3-bd",
+          "name": "MiniMax H3 (BD)",
+          "reasoning": true,
+          "contextWindow": 1000000,
+          "maxTokens": 64000,
+          "thinkingLevelMap": {
+            "max": "max"
+          }
+        },
+        {
           "id": "MiniMax-M2.5",
           "name": "MiniMax M2.5",
           "reasoning": true,
@@ -175,6 +195,11 @@
           "thinkingLevelMap": {
             "max": "max"
           }
+        },
+        {
+          "id": "claude-fable-5-2-q",
+          "name": "Claude Fable 5.2 (Q)",
+          "reasoning": true
         },
         {
           "id": "claude-fable-5-q",
@@ -372,6 +397,16 @@
           }
         },
         {
+          "id": "deepseek-v4-flash-guidor",
+          "name": "DeepSeek V4 Flash (Guidor)",
+          "reasoning": true,
+          "contextWindow": 1000000,
+          "maxTokens": 64000,
+          "thinkingLevelMap": {
+            "max": "max"
+          }
+        },
+        {
           "id": "deepseek-v4-flash-vision-exp",
           "name": "DeepSeek V4 Flash Vision Exp",
           "reasoning": true,
@@ -397,6 +432,21 @@
           "thinkingLevelMap": {
             "max": "max"
           }
+        },
+        {
+          "id": "deepseek-v4-pro-guidor",
+          "name": "DeepSeek V4 Pro (Guidor)",
+          "reasoning": true,
+          "contextWindow": 1000000,
+          "maxTokens": 64000,
+          "thinkingLevelMap": {
+            "max": "max"
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-1017-ali",
+          "name": "DeepSeek V4.1 Flash 1017 (ALI)",
+          "reasoning": true
         },
         {
           "id": "doubao-seed-2-0-mini-260428",
@@ -606,6 +656,11 @@
           }
         },
         {
+          "id": "gemini-4-carbon-q",
+          "name": "Gemini 4 Carbon (Q)",
+          "reasoning": true
+        },
+        {
           "id": "glm-5-2-260617",
           "name": "GLM-5.2",
           "reasoning": true,
@@ -775,6 +830,13 @@
           }
         },
         {
+          "id": "gpt-5.6-luna-dn",
+          "name": "GPT-5.6 Luna (DN)",
+          "reasoning": true,
+          "contextWindow": 1000000,
+          "maxTokens": 64000
+        },
+        {
           "id": "gpt-5.6-luna-quanter",
           "name": "GPT-5.6 Luna",
           "reasoning": true,
@@ -786,6 +848,13 @@
           "thinkingLevelMap": {
             "max": "max"
           }
+        },
+        {
+          "id": "gpt-5.6-sol-dn",
+          "name": "GPT-5.6 Sol (DN)",
+          "reasoning": true,
+          "contextWindow": 1000000,
+          "maxTokens": 64000
         },
         {
           "id": "gpt-5.6-sol-quanter",
@@ -801,6 +870,13 @@
           }
         },
         {
+          "id": "gpt-5.6-terra-dn",
+          "name": "GPT-5.6 Terra (DN)",
+          "reasoning": true,
+          "contextWindow": 1000000,
+          "maxTokens": 64000
+        },
+        {
           "id": "gpt-5.6-terra-quanter",
           "name": "GPT-5.6 Terra",
           "reasoning": true,
@@ -812,6 +888,13 @@
           "thinkingLevelMap": {
             "max": "max"
           }
+        },
+        {
+          "id": "gpt-6-astra-dn",
+          "name": "GPT-6 Astra (DN)",
+          "reasoning": true,
+          "contextWindow": 1000000,
+          "maxTokens": 64000
         },
         {
           "id": "gpt-6-astra-quanter",
@@ -827,6 +910,23 @@
           }
         },
         {
+          "id": "gpt-6-luna-dn",
+          "name": "GPT-6 Luna (DN)",
+          "reasoning": true
+        },
+        {
+          "id": "gpt-6-sol-dn",
+          "name": "GPT-6 Sol (DN)",
+          "reasoning": true
+        },
+        {
+          "id": "gpt-6.1-sol-dn",
+          "name": "GPT-6.1 Sol (DN)",
+          "reasoning": true,
+          "contextWindow": 1000000,
+          "maxTokens": 64000
+        },
+        {
           "id": "gpt-6.1-sol-quanter",
           "name": "GPT-6.1 Sol Q",
           "reasoning": true,
@@ -838,6 +938,51 @@
           "thinkingLevelMap": {
             "max": "max"
           }
+        },
+        {
+          "id": "gpt-6.1-terra-dn",
+          "name": "GPT-6.1 Terra (DN)",
+          "reasoning": true
+        },
+        {
+          "id": "gpt-6.2-astra-dn",
+          "name": "GPT-6.2 Astra (DN)",
+          "reasoning": true
+        },
+        {
+          "id": "gpt-6.2-astra-q",
+          "name": "GPT-6.2 Astra (Q)",
+          "reasoning": true
+        },
+        {
+          "id": "gpt-6.2-sol-dn",
+          "name": "GPT-6.2 Sol (DN)",
+          "reasoning": true,
+          "contextWindow": 1000000,
+          "maxTokens": 64000
+        },
+        {
+          "id": "gpt-6.2-sol-q",
+          "name": "GPT-6.2 Sol (Q)",
+          "reasoning": true,
+          "contextWindow": 1000000,
+          "maxTokens": 64000
+        },
+        {
+          "id": "gpt-image-1-dn",
+          "name": "GPT Image 1 (DN)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "gpt-image-1.5-dn",
+          "name": "GPT Image 1.5 (DN)",
+          "input": [
+            "text",
+            "image"
+          ]
         },
         {
           "id": "gpt-image-2",
@@ -860,6 +1005,14 @@
           ],
           "contextWindow": 1000000,
           "maxTokens": 64000
+        },
+        {
+          "id": "gpt-image-2-dn",
+          "name": "GPT Image 2 (DN)",
+          "input": [
+            "text",
+            "image"
+          ]
         },
         {
           "id": "gpt-image-2-q",
@@ -895,6 +1048,14 @@
           "maxTokens": 64000
         },
         {
+          "id": "gpt-image-2.5-flare-dn",
+          "name": "GPT Image 2.5 Flare (DN)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
           "id": "gpt-image-2.5-flare-grsai",
           "name": "GPT Image 2.5 Flare (GRS)",
           "reasoning": false,
@@ -928,6 +1089,14 @@
           "maxTokens": 64000
         },
         {
+          "id": "gpt-image-2.5-sunburst-dn",
+          "name": "GPT Image 2.5 Sunburst (DN)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
           "id": "gpt-image-2.5-sunburst-grsai",
           "name": "GPT Image 2.5 Sunburst (GRS)",
           "reasoning": false,
@@ -948,6 +1117,46 @@
           ],
           "contextWindow": 1000000,
           "maxTokens": 64000
+        },
+        {
+          "id": "gpt-image-2.6-flare-dn",
+          "name": "GPT Image 2.6 Flare (DN)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "gpt-image-2.6-flare-grsai",
+          "name": "GPT Image 2.6 Flare (GRS)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "gpt-image-2.6-grsai",
+          "name": "GPT Image 2.6 (GRS)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "gpt-image-2.6-sunburst-dn",
+          "name": "GPT Image 2.6 Sunburst (DN)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "gpt-image-2.6-sunburst-grsai",
+          "name": "GPT Image 2.6 Sunburst (GRS)",
+          "input": [
+            "text",
+            "image"
+          ]
         },
         {
           "id": "hy3",
@@ -1263,6 +1472,38 @@
           "maxTokens": 64000
         },
         {
+          "id": "seedance-2.0-fast-special-wt",
+          "name": "Seedance 2.0 Fast Special (WT)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "seedance-2.0-mini-special-wt",
+          "name": "Seedance 2.0 Mini Special (WT)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "seedance-2.0-special-wt",
+          "name": "Seedance 2.0 Special (WT)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "seedance-2.5-special-wt",
+          "name": "Seedance 2.5 Special (WT)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
           "id": "tencent-hailuo-h3",
           "name": "Tencent Hailuo H3",
           "reasoning": true,
@@ -1570,6 +1811,14 @@
           "maxTokens": 64000
         },
         {
+          "id": "wan-3.0-grsai",
+          "name": "Wan 3.0 (GRS)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
           "id": "wan3.0-video",
           "name": "Wan3.0 Video",
           "reasoning": false,
@@ -1581,6 +1830,14 @@
           "maxTokens": 64000
         },
         {
+          "id": "wan3.0-video-bd",
+          "name": "Wan 3.0 Video (BD)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
           "id": "wan3.0-video-prime",
           "name": "Wan3.0 Video Prime",
           "reasoning": false,
@@ -1590,6 +1847,14 @@
           ],
           "contextWindow": 1000000,
           "maxTokens": 64000
+        },
+        {
+          "id": "wan3.0-video-prime-bd",
+          "name": "Wan 3.0 Video Prime (BD)",
+          "input": [
+            "text",
+            "image"
+          ]
         }
       ]
     }
