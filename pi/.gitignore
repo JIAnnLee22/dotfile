@@ -48,5 +48,6 @@ missions/
 pi-plan/
 pi-plan_leases/
 run-history.jsonl
+pi-web-access/
 
 models-store.json
