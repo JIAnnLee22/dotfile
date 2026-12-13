@@ -1,0 +1,29 @@
+[Unit]
+Description=Recover an unbound FTSC1000 touchscreen at boot
+After=systemd-modules-load.service systemd-udev-trigger.service
+ConditionPathExists=/sys/bus/i2c/devices/i2c-FTSC1000:00
+ConditionPathExists=!/sys/bus/i2c/devices/i2c-FTSC1000:00/driver
+
+[Service]
+Type=oneshot
+TimeoutStartSec=30s
+# A late bind can enumerate the touchscreen without delivering events.
+# Repeat the proven unbind/rebind sequence after a successful first bind.
+ExecStart=:/usr/bin/sh -ec '\
+    id=i2c-FTSC1000:00; \
+    device=/sys/bus/i2c/devices/$id; \
+    driver=/sys/bus/i2c/drivers/i2c_hid_acpi; \
+    sleep 2; \
+    [ ! -L "$device/driver" ] || exit 0; \
+    test -w "$driver/bind"; \
+    if printf "%s" "$id" > "$driver/bind"; then \
+        sleep 2; \
+        printf "%s" "$id" > "$driver/unbind"; \
+    else \
+        [ ! -L "$device/driver" ] || exit 0; \
+    fi; \
+    sleep 2; \
+    printf "%s" "$id" > "$driver/bind"'
+
+[Install]
+WantedBy=multi-user.target
