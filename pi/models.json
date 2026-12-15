@@ -22,6 +22,50 @@
       }
     },
     "openai-codex": {
+      "models": [
+        {
+          "id": "gpt-6.3-astra",
+          "name": "GPT-6.3 Astra",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "thinkingLevelMap": {
+            "off": null,
+            "minimal": "low",
+            "low": "low",
+            "medium": "medium",
+            "high": "high",
+            "xhigh": "xhigh",
+            "max": "max"
+          },
+          "contextWindow": 272000,
+          "maxTokens": 128000,
+          "cost": {
+            "input": 8,
+            "output": 40,
+            "cacheRead": 0.4,
+            "cacheWrite": 10,
+            "tiers": [
+              {
+                "inputTokensAbove": 272000,
+                "input": 16,
+                "output": 60,
+                "cacheRead": 0.8,
+                "cacheWrite": 20
+              }
+            ]
+          },
+          "compat": {
+            "supportsOpenAIGrammarTools": true,
+            "supportsAdditionalTools": true,
+            "supportsToolSearch": true,
+            "supportsMidConvoSystemMessages": true,
+            "supportsMidConvoEffort": true
+          }
+        }
+      ],
       "modelOverrides": {
         "gpt-5.6-sol": {
           "contextWindow": 1050000
@@ -488,6 +532,10 @@
           }
         },
         {
+          "id": "doubao-seed-audio-1-5-261128",
+          "name": "Doubao Seed Audio 1.5 (261128)"
+        },
+        {
           "id": "doubao-seedance-2-5-260628",
           "name": "Doubao Seedance 2.5 (260628)",
           "reasoning": false,
@@ -565,6 +613,26 @@
           "maxTokens": 64000
         },
         {
+          "id": "doubao-seedream-5-5-261028",
+          "name": "Doubao Seedream 5.5 (261028)"
+        },
+        {
+          "id": "gemini-3-pro-image-dn",
+          "name": "Gemini 3 Pro Image (DN)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "gemini-3.1-flash-image-dn",
+          "name": "Gemini 3.1 Flash Image (DN)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
           "id": "gemini-3.1-flash-lite-preview",
           "name": "Gemini 3.1 Flash Lite",
           "reasoning": true,
@@ -617,6 +685,15 @@
           }
         },
         {
+          "id": "gemini-3.1-pro-preview-dn",
+          "name": "Gemini 3.1 Pro Preview (DN)",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
           "id": "gemini-3.1-pro-preview-guidor",
           "name": "Gemini 3.1 Pro (Guidor)",
           "reasoning": true,
@@ -628,6 +705,10 @@
           "thinkingLevelMap": {
             "max": "max"
           }
+        },
+        {
+          "id": "gemini-3.5-flash-lite-dn",
+          "name": "Gemini 3.5 Flash Lite (DN)"
         },
         {
           "id": "gemini-3.5-flash-q",
@@ -643,6 +724,10 @@
           }
         },
         {
+          "id": "gemini-3.8-flash-dn",
+          "name": "Gemini 3.8 Flash (DN)"
+        },
+        {
           "id": "gemini-4-argon-q",
           "name": "Gemini 4 Argon Q",
           "reasoning": true,
@@ -656,9 +741,46 @@
           }
         },
         {
+          "id": "gemini-4-carbon-dn",
+          "name": "Gemini 4 Carbon (DN)",
+          "reasoning": true
+        },
+        {
           "id": "gemini-4-carbon-q",
           "name": "Gemini 4 Carbon (Q)",
           "reasoning": true
+        },
+        {
+          "id": "gemini-4-hydrogen-dn",
+          "name": "Gemini 4 Hydrogen (DN)"
+        },
+        {
+          "id": "gemini-4-neon-dn",
+          "name": "Gemini 4 Neon (DN)"
+        },
+        {
+          "id": "gemini-nano-banana-2.1-dn",
+          "name": "Gemini Nano Banana 2.1 (DN)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "gemini-nano-banana-3-dn",
+          "name": "Gemini Nano Banana 3 (DN)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "gemini-nano-banana-3-tx",
+          "name": "Gemini Nano Banana 3 (TX)",
+          "input": [
+            "text",
+            "image"
+          ]
         },
         {
           "id": "glm-5-2-260617",
@@ -969,6 +1091,15 @@
           "maxTokens": 64000
         },
         {
+          "id": "gpt-6.3-astra-dn",
+          "name": "GPT-6.3 Astra (DN)",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
           "id": "gpt-image-1-dn",
           "name": "GPT Image 1 (DN)",
           "input": [
@@ -1159,6 +1290,18 @@
           ]
         },
         {
+          "id": "happywan",
+          "name": "HappyWan"
+        },
+        {
+          "id": "happywan-grsai",
+          "name": "HappyWan (GRS)"
+        },
+        {
+          "id": "happywan-prime",
+          "name": "HappyWan Prime"
+        },
+        {
           "id": "hy3",
           "name": "Hy3 (Tencent Hunyuan)",
           "reasoning": true,
@@ -1255,6 +1398,10 @@
           "maxTokens": 64000
         },
         {
+          "id": "magi-2",
+          "name": "Magi 2"
+        },
+        {
           "id": "minimax-h3-grsai",
           "name": "MiniMax H3 (GRS)",
           "reasoning": true,
@@ -1288,6 +1435,14 @@
           ],
           "contextWindow": 1000000,
           "maxTokens": 64000
+        },
+        {
+          "id": "nano-banana-3-grsai",
+          "name": "Nano Banana 3 (GRS)",
+          "input": [
+            "text",
+            "image"
+          ]
         },
         {
           "id": "nano-banana-pro",
@@ -1496,8 +1651,24 @@
           ]
         },
         {
+          "id": "seedance-2.0-wt",
+          "name": "Seedance 2.0 (WT)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
           "id": "seedance-2.5-special-wt",
           "name": "Seedance 2.5 Special (WT)",
+          "input": [
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "seedance-2.5-wt",
+          "name": "Seedance 2.5 (WT)",
           "input": [
             "text",
             "image"
