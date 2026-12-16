@@ -1,52 +1,57 @@
-* {
-    background-image: none;
-    box-shadow: none;
-}
+/* Match MangoBar's Catppuccin Mocha palette. */
+@define-color crust    #11111b;
+@define-color base     #1e1e2e;
+@define-color surface0 #313244;
+@define-color surface1 #45475a;
+@define-color surface2 #585b70;
+@define-color text     #cdd6f4;
+@define-color lavender #b4befe;
+@define-color peach    #fab387;
+@define-color red      #f38ba8;
 
 window {
-    background-color: rgba(20, 20, 20, 0.85);
+    background-color: alpha(@crust, 0.80);
 }
 
 button {
-    border-radius: 12px;
-    border: none;
-    color: #ffffff;
-    background-color: #2d2d2d;
-    background-size: 50%;
+    color: @text;
+    background-color: @base;
     background-repeat: no-repeat;
-    background-position: center;
-    padding: 20px 30px;
-    margin: 8px;
-    min-width: 120px;
-    min-height: 100px;
-    font-size: 14px;
-    font-family: "JetBrains Mono", "Fira Code", monospace;
+    background-position: center 37%;
+    background-size: 48px 48px;
+    border: 1px solid @surface1;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px alpha(@crust, 0.45);
+    text-shadow: none;
+    min-width: 150px;
+    padding: 10px 12px 26px;
+    font-family: "Maple Mono NF CN", "Maple Mono NL NF CN", monospace;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background-color 140ms ease-out, border-color 140ms ease-out;
 }
 
 button:hover {
-    background-color: #3d3d3d;
+    background-color: @surface0;
+    border-color: @surface2;
+}
+
+button:focus {
+    outline: 2px solid @lavender;
+    outline-offset: 2px;
 }
 
 button:active {
-    background-color: #6c6c6c;
+    background-color: @surface1;
 }
 
-#lock {
-    background-image: url("/usr/share/wlogout/icons/lock.png");
-}
+/* Use 2× PNG assets; wlogout's GTK environment may not load SVGs. */
+#lock      { background-image: url("icons/lock.png"); }
+#logout    { background-image: url("icons/logout.png"); }
+#suspend   { background-image: url("icons/suspend.png"); }
+#hibernate { background-image: url("icons/hibernate.png"); }
+#reboot    { background-image: url("icons/reboot.png"); color: @peach; }
+#shutdown  { background-image: url("icons/shutdown.png"); color: @red; }
 
-#logout {
-    background-image: url("/usr/share/wlogout/icons/logout.png");
-}
-
-#suspend {
-    background-image: url("/usr/share/wlogout/icons/suspend.png");
-}
-
-#reboot {
-    background-image: url("/usr/share/wlogout/icons/reboot.png");
-}
-
-#shutdown {
-    background-image: url("/usr/share/wlogout/icons/shutdown.png");
-}
+#reboot:hover   { border-color: @peach; }
+#shutdown:hover { border-color: @red; }

@@ -1,5 +1,59 @@
 // mangobar config (JSONC).
-{
+[
+	{
+		"output":["HDMI-A-1"],
+    "layer": "top",
+    "height": 30,
+    "buffer-scale": 1,
+    // "scroll-interval": 100,
+    // "smooth-scrolling-threshold": 5.0,
+
+    // This MangoBar version uses one layout for all outputs.
+    "modules-left": [
+        "workspaces",
+        "layout",
+        "window"
+    ],
+    "modules-center": [],
+    "modules-right": [
+        "hideclients",
+        "tray",
+        // "keymode",
+        // "keyboardlayout",
+        "clock#date",
+        "clock#time",
+        "custom/power"
+    ],
+    "clock#date": {
+        "format": "%A"
+    },
+    "clock#time": {
+        "format": "{:L%H:%M}"
+    },
+    "tray": {
+        "icon-size": 25,
+        "spacing": 10
+    },
+
+    // Center a 600×300 grid on the 1080×1920 portrait output.
+    "custom/power": {
+        "format": "󰣇",
+        "on-click": "wlogout -C ~/.config/mango/wlogout/style.css -l ~/.config/mango/wlogout/layout -b 3 -c 14 -r 14 -L 240 -R 240 -T 810 -B 810 -s --protocol layer-shell"
+    },
+    "layout": {
+        "format": "{}"
+    },
+    "window": {
+        "format": "{}",
+        "on-click": "",
+        "on-click-right": ""
+    },
+    "hideclients": {
+        "format": " {}"
+    }
+	},
+	{
+		"output":["DP-1"],
     "layer": "top",
     "height": 30,
     "buffer-scale": 1,
@@ -91,8 +145,10 @@
         "spacing": 10
     },
 
+    // Center a 600×300 grid on the 1920×1080 landscape output.
     "custom/power": {
         "format": "󰣇",
-        "on-click": "wlogout -C ~/.config/mango/wlogout/style.css -l ~/.config/mango/wlogout/layout -b 6 --protocol layer-shell"
+        "on-click": "wlogout -C ~/.config/mango/wlogout/style.css -l ~/.config/mango/wlogout/layout -b 3 -c 14 -r 14 -L 660 -R 660 -T 390 -B 390 -s --protocol layer-shell"
     }
-}
+	}
+]
