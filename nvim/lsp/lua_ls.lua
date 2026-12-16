@@ -1,25 +1,17 @@
--- LSP configuration for the Lua language server.
---
--- Neovim 0.11+ uses `vim.lsp.enable()` which automatically picks up files
--- inside the `lsp/` folder. This file is returned as a Lua table and Neovim
--- passes it straight to the LSP client.
---
--- Requirements: lua-language-server must be on your $PATH.
---   brew install lua-language-server
-
 return {
-	cmd = { "lua-language-server" },
-	filetypes = { "lua" },
-	settings = {
-		Lua = {
-			-- Neovim embeds LuaJIT, not vanilla Lua 5.1.
-			runtime = { version = "LuaJIT" },
-			workspace = {
-				-- Don't prompt about third-party libraries.
-				checkThirdParty = false,
-				-- Teach the server about Neovim's Lua API so it knows about `vim.*`.
-				library = { vim.env.VIMRUNTIME },
-			},
-		},
-	},
+    cmd = { 'lua-language-server' },
+    filetypes = { 'lua' },
+    root_markers = { { '.luarc.json', '.luarc.jsonc' }, 'init.lua', '.git' },
+    on_init = function(client)
+        local root = client.root_dir
+        if not root or vim.uv.fs_stat(root .. '/.luarc.json') or vim.uv.fs_stat(root .. '/.luarc.jsonc') then
+            return
+        end
+        if vim.uv.fs_realpath(root) == vim.uv.fs_realpath(vim.fn.stdpath('config')) then
+            client.settings.Lua = {
+                runtime = { version = 'LuaJIT' },
+                workspace = { checkThirdParty = false, library = { vim.env.VIMRUNTIME } },
+            }
+        end
+    end,
 }
