@@ -4,6 +4,18 @@ if cmd == 'android-lsp' and vim.fn.executable(cmd) == 0 then
     cmd = vim.fn.expand('~/Project/lsp/android/server/build/install/android-lsp/bin/android-lsp')
 end
 
+-- Gradle executes project code. Trust only exact, local paths outside the checkout.
+local function trusted(root)
+    local path = vim.uv.fs_realpath(root)
+    if not path then return false end
+    if vim.env.ANDROID_LSP_TRUSTED_ROOT ~= nil then
+        return vim.env.ANDROID_LSP_TRUSTED_ROOT == path
+    end
+    local list = vim.fn.stdpath('state') .. '/android-lsp-trusted-roots'
+    local ok, roots = pcall(vim.fn.readfile, list)
+    return ok and vim.tbl_contains(roots, path)
+end
+
 -- Static mode needs the namespace for R.string, but must not evaluate Gradle.
 local function namespace(module)
     for _, name in ipairs({ 'build.gradle.kts', 'build.gradle' }) do
@@ -36,7 +48,7 @@ return {
         local root = config.root_dir
         local module = vim.uv.fs_stat(root .. '/src') and root or root .. '/app'
         params.initializationOptions = {
-            trusted = vim.env.ANDROID_LSP_TRUSTED_ROOT == root,
+            trusted = trusted(root),
             namespace = vim.env.ANDROID_LSP_NAMESPACE or namespace(module),
             variant = 'debug',
         }

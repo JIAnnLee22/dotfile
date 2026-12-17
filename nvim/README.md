@@ -33,7 +33,7 @@ nvim samples/android/app/src/main/res/layout/activity_main.xml
 
 仅为带 `src/main/AndroidManifest.xml` 的 Gradle 模块中的 `.kt` 和 `.xml` 启动。标准 `app` 模块使用工程根，其余使用模块根。默认 `debug` 静态模式不执行工程 Gradle，不导入 SDK 或外部依赖。从模块构建文件读取字面量 `namespace`，动态配置可用 `ANDROID_LSP_NAMESPACE` 指定。
 
-**仅对已审查的工程**，可在工程根执行 `ANDROID_LSP_TRUSTED_ROOT="$(pwd -P)" nvim .`，允许该根目录执行 Gradle 导入。需安装对应 SDK，设置 `ANDROID_HOME`。当前上游为单模块原型，主要支持 Kotlin 和字符串资源，不提供 Java 语义分析，`R.layout`、`R.id` 可能误报。
+**仅对已审查的工程**，可在工程根执行 `ANDROID_LSP_TRUSTED_ROOT="$(pwd -P)" nvim .`，允许该根目录执行 Gradle 导入。需安装对应 SDK，设置 `ANDROID_HOME`。要永久信任，在 `:echo stdpath('state')` 对应目录的 `android-lsp-trusted-roots` 文件中添加 `pwd -P` 输出的绝对路径，每行一个，仅精确匹配；删除该行并重启即可撤销。环境变量优先，`ANDROID_LSP_TRUSTED_ROOT='' nvim .` 强制静态模式。信任目录意味着其中的 Gradle 脚本将以当前用户身份执行。当前上游仍为单模块原型，不提供通用 Java 语义分析。
 
 ## C/C++ 和 Lua
 
