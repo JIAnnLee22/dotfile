@@ -2,15 +2,15 @@
   "taskDefaults": {
     "explore": {
       "model": "vimedia/deepseek-flash-tx",
-      "thinking": "max"
+      "thinking": "xhigh"
     },
     "review": {
       "model": "vimedia/deepseek-flash-tx",
-      "thinking": "max"
+      "thinking": "xhigh"
     },
     "general": {
       "model": "vimedia/deepseek-flash-tx",
-      "thinking": "max"
+      "thinking": "xhigh"
     }
   }
 }

@@ -1,8 +1,8 @@
 {
   "collapseChangelog": true,
-  "defaultModel": "gpt-6.2-sol",
+  "defaultModel": "deepseek-flash-tx",
   "defaultProjectTrust": "ask",
-  "defaultProvider": "openai-codex",
+  "defaultProvider": "vimedia",
   "defaultThinkingLevel": "xhigh",
   "doubleEscapeAction": "tree",
   "editorPaddingX": 0,
