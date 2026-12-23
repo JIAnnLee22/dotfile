@@ -4,6 +4,11 @@
   "defaultProjectTrust": "ask",
   "defaultProvider": "vimedia",
   "defaultThinkingLevel": "xhigh",
+  "defaultTools": [
+    "+grep",
+    "+find",
+    "+ls"
+  ],
   "doubleEscapeAction": "tree",
   "editorPaddingX": 0,
   "extensions": [],

@@ -1,15 +1,15 @@
 {
   "taskDefaults": {
     "explore": {
-      "model": "vimedia/deepseek-flash-tx",
+      "model": "vimedia/DeepSeek-V4-Pro-tx",
       "thinking": "xhigh"
     },
     "review": {
-      "model": "vimedia/deepseek-flash-tx",
+      "model": "vimedia/DeepSeek-V4-Pro-tx",
       "thinking": "xhigh"
     },
     "general": {
-      "model": "vimedia/deepseek-flash-tx",
+      "model": "vimedia/DeepSeek-V4-Pro-tx",
       "thinking": "xhigh"
     }
   }
